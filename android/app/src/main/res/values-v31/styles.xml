@@ -1,0 +1,7 @@
+<resources>
+    <style name="LaunchTheme" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/paycycle_blue</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/paycycle_logo</item>
+        <item name="postSplashScreenTheme">@style/AppTheme</item>
+    </style>
+</resources>
